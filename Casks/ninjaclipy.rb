@@ -1,6 +1,6 @@
 cask "ninjaclipy" do
-  version "1.1.0"
-  sha256 "c355d6fe7b114bb574c6430266b00ffc1a6d668483b38268d6059fbf7b77ff97"
+  version "1.2.0"
+  sha256 "03c644d62a935ce91a8b73181c6822a8a86da500a7a9d429eaa7c86218a401fb"
 
   url "https://github.com/cesarnml/ninjaclipy/releases/download/v#{version}/NinjaClipy.dmg"
   name "NinjaClipy"
